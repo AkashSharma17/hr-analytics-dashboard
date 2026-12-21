@@ -8,7 +8,7 @@ An interactive Tableau dashboard analyzing employee demographics, attrition and 
 ## Dashboard Preview
 ![HR Analytics Dashboard Preview](hr_dashboard_preview.png)
 
-Filtered view (Education Field = Marketing):
+Filtered view (Education Field = Medical):
 
 ![HR Analytics Dashboard filtered](hr_dashboard_filtered.png)
 
